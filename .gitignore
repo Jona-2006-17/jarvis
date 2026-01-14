@@ -1,0 +1,7 @@
+.env
+
+backend_python/venv/
+bot/venv-bot/
+__pycache__/
+
+
